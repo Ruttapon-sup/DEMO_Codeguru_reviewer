@@ -4,7 +4,7 @@ import java.sql.*;
 public class BadCodeExample {
 
     // 🔐 Hardcoded credentials (Security issue)
-    private static final String DB_URL = "jdbc:mysql://localhost:3306/test";
+    private static final String DB_URL = "jdbc:mysql://localhost:3307/test";
     private static final String USER = "admin";
     private static final String PASS = "password123";
 
